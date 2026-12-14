@@ -1,0 +1,14 @@
+{
+  "name": "shadow-puppeteer-project-8",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZIG SIM + Wekinator DTW + p5.js shadow puppet theater",
+  "scripts": {
+    "start": "node bridge.js",
+    "check": "node --check bridge.js && node --check sketch.js"
+  },
+  "dependencies": {
+    "osc": "2.4.5",
+    "osc-js": "2.4.1"
+  }
+}
